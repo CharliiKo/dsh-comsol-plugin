@@ -1,0 +1,23 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="comsolCubeTop" x1="18" y1="7" x2="18" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="comsolCubeLeft" x1="8" y1="13" x2="18" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#1E40AF" />
+    </linearGradient>
+    <linearGradient id="comsolCubeRight" x1="18" y1="13" x2="28" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <polygon points="18,7 28,12.5 18,18 8,12.5" fill="url(#comsolCubeTop)" />
+  <polygon points="8,12.5 18,18 18,29 8,23.5" fill="url(#comsolCubeLeft)" />
+  <polygon points="18,18 28,12.5 28,23.5 18,29" fill="url(#comsolCubeRight)" />
+  <path d="M13 9.75L23 15.25M23 9.75L13 15.25" stroke="#DBEAFE" stroke-width="1.1" stroke-linecap="round" />
+  <path d="M8 18L18 23.5L28 18" stroke="#E0F2FE" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M13 15.25V26.25M23 15.25V26.25" stroke="#BAE6FD" stroke-width="1.0" stroke-linecap="round" />
+  <circle cx="18" cy="18" r="2.1" fill="#F59E0B" stroke="#FFFFFF" stroke-width="0.9" />
+</svg>

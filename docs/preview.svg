@@ -1,0 +1,63 @@
+<svg width="640" height="300" viewBox="0 0 640 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardGrad1" x1="36" y1="54" x2="196" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="cardGrad2" x1="240" y1="54" x2="400" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.07" />
+    </linearGradient>
+    <linearGradient id="cardGrad3" x1="444" y1="54" x2="604" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0.07" />
+    </linearGradient>
+  </defs>
+
+  <!-- Step 1: Model Card -->
+  <rect x="36" y="54" width="160" height="192" rx="14" fill="url(#cardGrad1)" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect x="54" y="74" width="68" height="10" rx="5" fill="#3B82F6" fill-opacity="0.85" />
+  <rect x="54" y="98" width="124" height="22" rx="4" fill="#1D4ED8" fill-opacity="0.75" />
+  <rect x="54" y="124" width="124" height="12" rx="3" fill="#F97316" fill-opacity="0.85" />
+  <rect x="54" y="140" width="124" height="26" rx="4" fill="#10B981" fill-opacity="0.8" />
+  <rect x="54" y="170" width="124" height="12" rx="3" fill="#F59E0B" fill-opacity="0.85" />
+  <rect x="54" y="186" width="124" height="36" rx="4" fill="#EF4444" fill-opacity="0.75" />
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M204 150H232" stroke="#64748B" stroke-width="2" stroke-linecap="round" />
+  <path d="M226 144L233 150L226 156" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Step 2: Cross-Platform Java Compile & JRE -->
+  <rect x="240" y="54" width="160" height="192" rx="14" fill="url(#cardGrad2)" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect x="258" y="74" width="84" height="10" rx="5" fill="#0EA5E9" fill-opacity="0.85" />
+  <rect x="258" y="98" width="96" height="8" rx="4" fill="#38BDF8" fill-opacity="0.7" />
+  <rect x="258" y="114" width="118" height="8" rx="4" fill="#94A3B8" fill-opacity="0.65" />
+  <rect x="258" y="130" width="82" height="8" rx="4" fill="#94A3B8" fill-opacity="0.65" />
+  <rect x="258" y="146" width="108" height="8" rx="4" fill="#14B8A6" fill-opacity="0.75" />
+  <!-- Gear / Compile Symbol -->
+  <circle cx="320" cy="196" r="24" fill="#0EA5E9" fill-opacity="0.16" stroke="#0EA5E9" stroke-width="1.5" />
+  <path d="M311 190L305 196L311 202M329 190L335 196L329 202M322 187L318 205" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M408 150H436" stroke="#64748B" stroke-width="2" stroke-linecap="round" />
+  <path d="M430 144L437 150L430 156" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Step 3: mphserver + Meshed Model Output -->
+  <rect x="444" y="54" width="160" height="192" rx="14" fill="url(#cardGrad3)" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5" />
+  <rect x="462" y="74" width="76" height="10" rx="5" fill="#F59E0B" fill-opacity="0.85" />
+  <!-- Meshed surface triangles -->
+  <g stroke="#F8FAFC" stroke-opacity="0.85" stroke-width="1">
+    <polygon points="462,102 524,102 493,144" fill="#2563EB" fill-opacity="0.82" />
+    <polygon points="524,102 586,102 555,144" fill="#0EA5E9" fill-opacity="0.82" />
+    <polygon points="524,102 493,144 555,144" fill="#14B8A6" fill-opacity="0.82" />
+    <polygon points="462,102 493,144 462,186" fill="#3B82F6" fill-opacity="0.78" />
+    <polygon points="493,144 555,144 524,186" fill="#22C55E" fill-opacity="0.82" />
+    <polygon points="555,144 586,102 586,186" fill="#EAB308" fill-opacity="0.82" />
+    <polygon points="462,186 493,144 524,186" fill="#10B981" fill-opacity="0.82" />
+    <polygon points="555,144 586,186 524,186" fill="#F97316" fill-opacity="0.85" />
+  </g>
+  <!-- Status dot + output bars -->
+  <circle cx="470" cy="212" r="5" fill="#10B981" />
+  <rect x="484" y="208" width="96" height="8" rx="4" fill="#94A3B8" fill-opacity="0.7" />
+  <rect x="462" y="224" width="124" height="8" rx="4" fill="#F59E0B" fill-opacity="0.55" />
+</svg>

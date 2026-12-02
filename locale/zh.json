@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "COMSOL 自动化",
+    "description": "在 Windows、macOS 与 Linux 上连接本机已启动的 COMSOL Multiphysics 服务（mphserver）。提供内置 `comsol` 技能（模型卡片建模规范）、三个跨平台原生工具（`comsol_status`、`comsol_generate_model_card_java`、`comsol_run_java`）以及可选的「COMSOL Simulation」智能体预设。需要 COMSOL 6.2+ 与本地监听中的 `mphserver`；关闭插件将移除相关技能、工具与预设。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "COMSOL automation",
+    "description": "Drives an already running COMSOL Multiphysics server (mphserver) from DeepSeek Harness on Windows, macOS, and Linux. Registers the bundled `comsol` skill (model-card workflow), three native tools (`comsol_status`, `comsol_generate_model_card_java`, `comsol_run_java`), and the `COMSOL Simulation` agent preset. Requires COMSOL Multiphysics 6.2+ and a locally running `mphserver`; disabling removes the COMSOL skill, tools, and preset.",
+    "detail": "docs/DETAIL.md"
+  }
+}

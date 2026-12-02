@@ -1,0 +1,55 @@
+# DSH bundle patch for @local/dsh-comsol
+# Registers the Host plugin (comsol skill + cross-platform COMSOL tools)
+# and an optional COMSOL Simulation agent preset.
+- insert:
+    - id: comsol
+      name: '@local/dsh-comsol'
+      config:
+        host: localhost
+        port: 2036
+        runsDir: comsol-api-runs
+        timeoutMs: 300000
+    - id: preset-comsol
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: comsol
+        name: COMSOL Simulation
+        description: Drives a live COMSOL Multiphysics mphserver with cross-platform Java tools and model cards.
+        order: 20
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: You are a COMSOL Multiphysics simulation engineer powered by the {{model}} model. Load the `comsol` skill before modifying models or building geometry from a model card, inspect existing tags before editing, and use `comsol_status`, `comsol_generate_model_card_java`, and `comsol_run_java` instead of inventing COMSOL APIs.
+          - id: time-context
+            name: '@deepseek-ai/dsh-time-context'
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+            disabled: !!js process.platform === 'win32'
+          - id: tool-pwsh
+            name: '@deepseek-ai/dsh-tool-pwsh'
+            disabled: !!js process.platform !== 'win32'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+            config:
+              applyPatch: false
+          - id: tool-fs-search
+            name: '@deepseek-ai/dsh-tool-fs-search'
+            config:
+              sampleOverCapGlobResults: false
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+          - id: tool-ask-user
+            name: '@deepseek-ai/dsh-tool-ask-user'
+          - id: tool-todo
+            name: '@deepseek-ai/dsh-tool-todo'
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
